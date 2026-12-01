@@ -1,0 +1,25 @@
+{
+  "controls": [
+    {
+      "id": "PQC-01",
+      "domain": "Inventory",
+      "control": "Maintain a Cryptographic Bill of Materials (CBOM) for all systems",
+      "status": "REVIEW",
+      "priority": "P1"
+    },
+    {
+      "id": "PQC-02",
+      "domain": "Algorithm",
+      "control": "Deprecate RSA < 3072-bit and all ECDSA by 2027",
+      "status": "PLANNED",
+      "priority": "P1"
+    },
+    {
+      "id": "PQC-03",
+      "domain": "Algorithm",
+      "control": "Deploy ML-KEM (FIPS 203) for all key encapsulation",
+      "status": "IN_PROGRESS",
+      "priority": "P1"
+    }
+  ]
+}
